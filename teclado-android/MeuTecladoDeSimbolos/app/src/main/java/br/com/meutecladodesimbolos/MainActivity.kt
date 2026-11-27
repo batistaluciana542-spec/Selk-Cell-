@@ -31,5 +31,6 @@ class MainActivity : Activity() {
                 (getSystemService(Context.INPUT_METHOD_SERVICE) as InputMethodManager).showInputMethodPicker()
             }
         })
+        setContentView(layout)
     }
 }
