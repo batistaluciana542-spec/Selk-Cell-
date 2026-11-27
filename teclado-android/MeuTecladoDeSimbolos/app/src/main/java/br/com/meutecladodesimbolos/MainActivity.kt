@@ -18,7 +18,7 @@ class MainActivity : Activity() {
             setPadding(pad, pad, pad, pad)
         }
         layout.addView(TextView(this).apply {
-            text = "Meu Teclado de Símbolos\n\nSeu símbolo personalizado usa o código U+E000. Ative o teclado abaixo e depois selecione-o no seletor de teclados do Android."
+            text = "Meu Teclado de Emoji\n\nAtive o teclado abaixo e depois selecione-o no seletor do Android. Toque no desenho para tentar inseri-lo na conversa como imagem. Se o aplicativo não aceitar, será aberta a opção de compartilhar."
             textSize = 18f
         })
         layout.addView(Button(this).apply {
@@ -31,10 +31,5 @@ class MainActivity : Activity() {
                 (getSystemService(Context.INPUT_METHOD_SERVICE) as InputMethodManager).showInputMethodPicker()
             }
         })
-        layout.addView(TextView(this).apply {
-            text = "\nObservação: outros aplicativos e aparelhos só mostrarão o desenho se tiverem a fonte correspondente. Caso contrário, poderão exibir um quadrado vazio."
-            textSize = 14f
-        })
-        setContentView(layout)
     }
 }
